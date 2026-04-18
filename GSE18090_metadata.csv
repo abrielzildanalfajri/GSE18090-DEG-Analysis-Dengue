@@ -1,0 +1,27 @@
+sample_id,group,condition
+GSM452230,ND,Non-Dengue
+GSM452231,ND,Non-Dengue
+GSM452232,ND,Non-Dengue
+GSM452233,ND,Non-Dengue
+GSM452234,ND,Non-Dengue
+GSM452235,ND,Non-Dengue
+GSM452236,ND,Non-Dengue
+GSM452237,ND,Non-Dengue
+GSM452240,DF,Dengue Fever
+GSM452241,DF,Dengue Fever
+GSM452242,DF,Dengue Fever
+GSM452243,DF,Dengue Fever
+GSM452244,DF,Dengue Fever
+GSM452245,DF,Dengue Fever
+GSM452246,DF,Dengue Fever
+GSM452247,DF,Dengue Fever
+GSM452250,DHF,Dengue Hemorrhagic Fever
+GSM452251,DHF,Dengue Hemorrhagic Fever
+GSM452252,DHF,Dengue Hemorrhagic Fever
+GSM452253,DHF,Dengue Hemorrhagic Fever
+GSM452254,DHF,Dengue Hemorrhagic Fever
+GSM452255,DHF,Dengue Hemorrhagic Fever
+GSM452256,DHF,Dengue Hemorrhagic Fever
+GSM452257,DHF,Dengue Hemorrhagic Fever
+GSM452258,DHF,Dengue Hemorrhagic Fever
+GSM452259,DHF,Dengue Hemorrhagic Fever
